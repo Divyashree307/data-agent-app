@@ -1,0 +1,35 @@
+
+SQLite format 3@  .�
+y�
+�y�	--�Etableonboarding_stepsonboarding_stepsCREATE TABLE onboarding_steps (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        step_name TEXT NOT NULL,
+        step_order INTEGER NOT NULL,
+        users_completed INTEGER NOT NULL,
+        description TEXT
+    )�w�MtableusersusersCREATE TABLE users (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        username TEXT NOT NULL,
+        email TEXT NOT NULL,
+        status TEXT NOT NULL,
+        plan TEXT NOT NULL,
+        created_at TEXT NOT NULL
+    )P++Ytablesqlite_sequencesqlite_sequenceCREATE TABLE sqlite_sequence(name,seq)�,�/tablerevenuerevenueCREATE TABLE revenue (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        year INTEGER NOT NULL,
+        quarter TEXT NOT NULL,
+        month TEXT NOT NULL,
+        revenue_amount REAL NOT NULL,
+        cost_amount REAL NOT NULL,
+        new_users INTEGER NOT NULL
+    )
+�����z`F*����Q4December��� ��Q4November�(�PD
+�Q4Octoberw���	�Q3September[�����Q3August@P��|�Q3July0��^�Q2JuneX�p6�Q2May�����Q2April�����Q1March� }��Q1February��y��Q1January��u0x
+����-onboarding_steps	users
+revenue
+
+���L��d(
+�
+�=
+#/!!julia_statsjulia@example.comactiveenterprise2025-04-183	+!ian_cloudian@example.comactivefree2025-04-02:#/!helen_scalehelen@example.comactivepremium2025-03-159%/!grace_hustlegrace@example.compendingfree2025-03-10=#/!!frank_adminfrank@example.comactiveenterprise2025-03-017!+!eva_growtheva@example.comactivepremium2025-02-283+!dan_devdan@example.cominactivefree2025-02-12@%3!!charlie_datacharlie@example.comactiveenterprise2025-02-055#+!bob_builderbob@example.comactivefree2025-01-209!/!alice_techalice@example.comactivepremium2025-01-15
+��t'��J;c5. Subscription UpgradexUser upgrades to Premium or Enterprise planQ=m4. First Query Execution�User executes their first database insight queryK=a3. Profile CustomizationlUser fills details and selects preferencesH7a2. Email VerificationRUser verifies their email address via link@)	a1. User Signup�User creates a new account on the platform
